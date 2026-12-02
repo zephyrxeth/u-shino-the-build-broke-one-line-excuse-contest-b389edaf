@@ -1,2 +1,2 @@
-print("""my machine likes to build things, but it needs a little coaxing to start."")
+print('I have a droid that constructs and it sports a ticker so just be polite.')
 # end
